@@ -1,1 +1,122 @@
-# sabrina1
+# sabrina1: REAP Consultant Roster application
+
+This repository holds Sabrina Meninno's application to the **Risk-informed Early Action Partnership (REAP) Consultant Roster**. That is vacancy **S19215**, posted by IFRC on 19/11/2026 and closing on **18/12/2026**. The role is home-based, for up to 30 working days per assignment.
+
+It contains no software. Every file is a document, and all of them are stored with Git LFS. After cloning, run `git lfs pull` to download the real files.
+
+## Contents
+
+| File | What it is | Size |
+|---|---|---|
+| `Job details_ Risk-informed Early Action Partnership (REAP) - Consultant Roster.pdf` | Vacancy notice, saved from the IFRC careers site | 5 pp. |
+| `Sabrina_Meninno_cv_30062025.docx` | CV | ~6 pp. |
+| `Sabrina_Meninno_REAP_Expertise_Statement_v3.docx` | Expertise statement that replaces a cover letter. The call limits it to **2 A4 pages** | 2 pp. |
+| `Workshop_risorse_idriche_report.pdf` | GreenAdapt2Extremes workshop report, in Italian (work sample) | 27 pp. |
+| `Annexes_v2IOC.zip` | 35 deliverables from the EU–IOC / UNDRR Indian Ocean EWEA assessment (work sample) | 49 MB |
+
+## 1. The vacancy
+
+REAP is a partnership hosted by IFRC. Its members come from the climate, humanitarian and development communities. It is starting its **2030 strategy** phase, which puts weight on two things: being led by climate-vulnerable governments through regional intergovernmental organisations, and having Partners take ownership of the work. The roster is a pool of consultants with expertise in early warning–early action (EWEA), anticipatory action and pre-arranged financing.
+
+**What applicants must submit:** a CV, plus a document of at most 2 pages that covers:
+
+1. A ranking of the four EWEA pillars, from 1 to 4.
+2. A ranking of the EWEA foundational elements: policy and institutions, community engagement, finance, and M&E, plus "Other".
+3. Technical skills.
+4. Key projects.
+5. Up to 5 publications.
+6. Up to 5 consultancies or research activities.
+7. Languages, availability (short-term or long-term), and anything else relevant.
+
+## 2. Candidate profile (from the CV)
+
+- **Background:** environmental engineer. PhD from the University of Trento (2015) on gravity-driven granular flows. M.Sc. and B.Sc. from Sapienza University of Rome, both cum laude. Over 14 years of research and technical work.
+- **Career path:**
+  - Geotechnics and geohazards: rockslide early warning at Sapienza (2011), snow avalanches for the Province of Trento (2012).
+  - Postdoctoral research in fluid mechanics and hydraulics: Trento (2015–16), IST Lisbon (2016–18), then independent researcher in Berlin (2018–20).
+  - Coastal climate risk for the Veneto Region on the Interreg "Change We Care" project (2020–21).
+  - **Since March 2021:** EWS and disaster risk management researcher at **CIMA Research Foundation** in Savona, Italy.
+- **EWEA portfolio since 2021:**
+  - PPRD East 3 & 4 for DG ECHO: EWS work package lead, then Deputy Team Leader.
+  - IPA Floods and Fires for DG ECHO.
+  - IOC / UNDRR assessment of early warning systems in four Indian Ocean island states.
+  - IT-Alert, Italy's public alert system.
+  - ARISTOTLE for DG ECHO: forest-fire duty officer and impact-based forecasting for Ukraine and Sudan.
+  - SAILOR, MISA, PROTERINA 4 Future, GreenAdapt2Extremes, an AICS project in Viet Nam, and reviewing for CLIMAAX.
+- **Hazards covered:** floods, drought, wildfires, snow avalanches and landslides.
+- **Languages:** Italian (native), English (fluent), German (B2, Goethe certificate), Portuguese (A2).
+- **Tools:** Python data stack, GIS, HEC-RAS, SWMM, Matlab and R.
+
+## 3. Expertise statement (v3)
+
+**Pillar ranking:**
+
+1. Preparedness and anticipatory action
+2. Risk knowledge
+3. Monitoring and forecasting
+4. Warning dissemination
+
+**Foundational elements ranking:**
+
+1. Policy and institutional arrangements
+2. M&E
+3. Community engagement
+4. Finance. The statement is open about this: the experience is at assessment level only.
+
+Under "Other" it lists cross-pillar system assessment, operational validation, capacity development and regional cooperation.
+
+**Key projects:** PPRD East 3 & 4, IOC (Indian Ocean), IPA Floods and Fires, PROTERINA 4 Future and GreenAdapt2Extremes. The statement links IOC work in Madagascar to anticipatory-action financing: Start Network triggers, Start Ready and national contingency funds.
+
+**Publications:** four, against a maximum of five. They are a 2026 SISC conference presentation, the 2026 CIMA guidelines on simulation exercises, a 2023 ECMWF Newsletter article, and the 2023 IPA Floods and Fires criteria for EW–EA links.
+
+**Consultancies:** five, listed by name only.
+
+**Strengths compared with the call:**
+- The statement answers every heading in the call and fits on 2 pages. I checked this by rendering it with LibreOffice.
+- Its two lead strengths, anticipatory action and policy or institutional arrangements, are close to REAP's 2030 priorities.
+- The IOC work is a regional intergovernmental case, which matches the strategy's focus on working through regional organisations.
+- It states plainly that finance experience is limited.
+
+## 4. Supporting material
+
+### `Annexes_v2IOC.zip`: Improving Early Warning for Early Action in four Indian Ocean Island States
+
+This is an EU–Indian Ocean Commission programme, "Resilience Building and Disaster Response Management in the Indian Ocean" (RDRM-IO). UNDRR implemented it in 2023–2025, with CIMA, RCMRD and UNU-EHS as partners. It covered Madagascar, Comoros, Mauritius and Seychelles.
+
+| Group | Contents |
+|---|---|
+| Ch8_1–2 | Project summary sheet (objectives, mapped to the MHEWS pillars) and a large one-page graphic |
+| Objective 1 (D1.2–D1.3) | Concept note and report from the October 2023 inception consultation |
+| Objective 2 (D2.3–D2.4) | Country meeting notes, the **EW-EAS methodological guidance note** (Feb 2024), assessment templates in English and French (xlsx), and an IT-infrastructure checklist |
+| Objective 3 (D3.1–D3.4) | Preliminary country analyses, mission reports for all four countries, Madagascar consultations, **EW-EAS assessments** for Madagascar (EN/FR) and Seychelles, ICT assessments for all four countries, and a Comoros note on making the early warning system (SAP) operational |
+| Objective 4 (D4.2–D4.4) | TTX/SIMEX concept notes and reports for Madagascar (EN/FR) and Seychelles, and short policy briefs |
+
+Sabrina Meninno is named in 7 of the annexes. They are the Madagascar and Seychelles meeting notes, the Madagascar consultations, the Seychelles TTX report, and three documents that cite her 2023 EW–EA criteria as the basis of the method (the guidance note and the English and French Madagascar assessments). Partners wrote several of the other annexes, such as the RCMRD reports on Seychelles and Mauritius and the UNU-EHS SIMEX reports.
+
+### `Workshop_risorse_idriche_report.pdf`
+
+This is the GreenAdapt2Extremes report on two stakeholder workshops in the Aosta Valley, held in May 2025 and February 2026. Its title translates as "Water resource use and management and adaptation policies in the Aosta Valley". It covers flood and drought impact webs, a shared 2050 vision for the region (the "Carta di Quart"), 14 priority risks, a multi-criteria analysis of adaptation measures, and a preview of the third workshop on adaptation pathways. One of the measures is better emergency plans and alert procedures.
+
+## 5. Issues to fix before submitting (deadline 18/12/2026)
+
+**Must fix:**
+1. **Availability is still a placeholder.** The statement reads "[To be confirmed: short-term / long-term assignments and mission availability.]". The call asks for this directly.
+2. **The CV header has no email.** It reads "Email []". It also mentions LinkedIn but gives no link.
+3. **The project acronym doesn't match.** The CV and statement call the project "IOC-RDMRR", but the project's own documents use "RDRM-IO" (Resilience Building and Disaster Response Management in the Indian Ocean). Pick one name, preferably the official one.
+4. **`Annex_Ch8_2.pdf` is damaged.** It is 15.6 MB but has no cross-reference table or trailer, so standard readers can't open it. Re-export it from the source, or leave it out.
+
+**Should fix:**
+
+5. **The CV filename date is out of date.** It is `_30062025`, but the CV includes work from late 2026, such as the November 2026 SISC conference. Rename it, for example to `Sabrina_Meninno_CV_2026-12.docx`.
+6. **The CV publications heading contradicts its first entry.** The heading says "[excluding conferences]", but the first item is a SISC conference presentation.
+7. **Typos in the CV:**
+   - "Support ì the development"
+   - "landlside"
+   - "adaption plan"
+   - "Prof. Prof. Dr. Massimo Grisolia"
+   - "Euleterio Toro" should be "Eleuterio"
+   - The IAHR-WMO stream-gauging course lists the same lecturer as the numerical-methods course above it. This looks like a copy-paste error.
+8. **The country count for PPRD East needs checking.** The statement says "five Eastern Partnership countries", while the CV lists four for phase 4 (Armenia, Azerbaijan, Moldova and Ukraine) and five for phase 3 (adding Georgia). The statement is accurate for both phases together. Just make sure it reads that way.
+9. **The workshop report is only in Italian.** If it goes to IFRC, add a one-paragraph English summary.
+10. **The annex bundle is large.** It is 49 MB with 35 files, including EN/FR duplicates. Check the IFRC portal's upload limits. A short set might be enough: the guidance note (D2.3), the Madagascar assessment in English (D3.3), the Madagascar SIMEX report in English (D4.4) and the short briefs (D4.3).
+11. **Optional:** the statement could add a fifth publication, or one line of scope for each of the five consultancies.

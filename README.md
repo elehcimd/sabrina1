@@ -61,13 +61,13 @@ REAP is a partnership hosted by IFRC. Its members come from the climate, humanit
 1. Policy and institutional arrangements
 2. M&E
 3. Community engagement
-4. Finance. The statement is open about this: the experience is at assessment level only.
+4. Finance. The statement describes this as assessment-level experience, with a growing focus on linking operational preparedness with pre-arranged financing.
 
 Under "Other" it lists cross-pillar system assessment, operational validation, capacity development and regional cooperation.
 
-**Key projects:** PPRD East 3 & 4, IOC (Indian Ocean), IPA Floods and Fires, PROTERINA 4 Future and GreenAdapt2Extremes. The statement links IOC work in Madagascar to anticipatory-action financing: Start Network triggers, Start Ready and national contingency funds.
+**Key projects:** PPRD East 3 & 4, RDRM-IO (Indian Ocean), IPA Floods and Fires, IT-Alert and PROTERINA 4 Future. For Madagascar, the statement says she observed how humanitarian anticipatory action arrangements interact with national contingency plans during consultations and the national SIMEX.
 
-**Publications:** four, against a maximum of five. They are a 2026 SISC conference presentation, the 2026 CIMA guidelines on simulation exercises, a 2023 ECMWF Newsletter article, and the 2023 IPA Floods and Fires criteria for EW–EA links.
+**Publications:** five, the maximum allowed. They are a 2026 SISC conference presentation, the 2026 CIMA guidelines on simulation exercises, a 2023 ECMWF Newsletter article, the 2023 IPA Floods and Fires criteria for EWEA links, and the PPRD East 3 wildfire EWS and EWEA guidelines she coordinated.
 
 **Consultancies:** five, listed by name only.
 
@@ -100,14 +100,19 @@ This is the GreenAdapt2Extremes report on two stakeholder workshops in the Aosta
 ## 5. Status before submitting (deadline 18/12/2026)
 
 **Still open:**
-1. **Availability is still a placeholder.** The statement reads "[To be confirmed: short-term / long-term assignments and mission availability.]". The call asks for this directly.
-2. **`Annex_Ch8_2.pdf` is damaged.** It is 15.6 MB but has no cross-reference table or trailer, so standard readers can't open it. Re-export it from the source, or leave it out.
-3. **The workshop report is only in Italian.** If it goes to IFRC, add a one-paragraph English summary.
-4. **The annex bundle is large.** It is 49 MB with 35 files, including EN/FR duplicates. Check the IFRC portal's upload limits. A short set might be enough: the guidance note (D2.3), the Madagascar assessment in English (D3.3), the Madagascar SIMEX report in English (D4.4) and the short briefs (D4.3).
-5. **Optional:** the statement could add a fifth publication, or one line of scope for each of the five consultancies.
+1. **`Annex_Ch8_2.pdf` is damaged.** It is 15.6 MB but has no cross-reference table or trailer, so standard readers can't open it. Re-export it from the source, or leave it out.
+2. **The workshop report is only in Italian.** If it goes to IFRC, add a one-paragraph English summary.
+3. **The annex bundle is large.** It is 49 MB with 35 files, including EN/FR duplicates. Check the IFRC portal's upload limits. A short set might be enough: the guidance note (D2.3), the Madagascar assessment in English (D3.3), the Madagascar SIMEX report in English (D4.4) and the short briefs (D4.3).
+4. **Optional:** the statement could add a fifth publication, or one line of scope for each of the five consultancies.
 
 **Done (December 2026 revision):**
-- **CV and statement now agree:** the CV backs up every claim in the statement, including M&E, the Italian Red Cross collaboration, the IBF protocols, and the Start Network and pre-arranged financing analysis.
+- **Statement:**
+  - Availability now reads "Available for both short-term and long-term assignments, home-based, with availability for missions."
+  - It now cites the CV's figures (17 countries, 20 simulation exercises, more than 70 institutions).
+  - IT-Alert replaces GreenAdapt2Extremes in the key projects.
+  - PPRD East now covers six countries.
+  - Five publications.
+- **CV and statement now agree:** the CV backs up every claim in the statement, including M&E, the Italian Red Cross collaboration and the IBF protocols. In both documents, the Madagascar anticipatory-action work is now described as observed rather than analysed.
 - **Official project name:** both documents now use "RDRM-IO" (EU / Indian Ocean Commission, implemented by UNDRR). The CV entry mentions the September 2024 Madagascar SIMEX.
 - **Layout:**
   - The page count in the header is automatic, so it no longer shows "5 / 4".

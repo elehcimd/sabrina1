@@ -22,7 +22,7 @@
   --accent:#e2651d; --side:#efeff1; --sidew:28.5%;
 }
 @page{
-  size:A4; margin:15mm 0 11mm 0;
+  size:A4; margin:15mm 0 10mm 0;
   background:linear-gradient(90deg,var(--side) 0 var(--sidew),#fff var(--sidew));
   @top-center{
     content:"SABRINA MENINNO   \2002  Environmental Engineer, EWEA and DRM, PhD";
@@ -96,14 +96,20 @@ a{color:inherit;text-decoration:none}
 .tags{display:flex;gap:1.2mm;flex-wrap:nowrap;white-space:nowrap}
 .tags span{font-family:Montserrat;font-weight:700;font-size:5.6pt;letter-spacing:.06em;color:var(--accent);
   border:.3mm solid var(--accent);border-radius:2mm;padding:.15mm 1.3mm;line-height:1.5}
+.eh .org{font-weight:400;font-style:italic;color:var(--muted);font-size:8.4pt}
 .meta{font-style:italic;color:var(--muted);font-size:8.4pt;margin:.3mm 0 .6mm;break-after:avoid}
 .desc{margin:.2mm 0 .8mm}
 .main ul,.wide ul{list-style:none;margin:.6mm 0 0;padding:0}
 .main li,.wide li{position:relative;padding-left:4mm;margin:0 0 .9mm;break-inside:avoid}
 .main li::before,.wide li::before{content:"";position:absolute;left:.6mm;top:1.5mm;width:1.35mm;height:1.35mm;border-radius:50%;background:var(--accent)}
-.pubs li{margin-bottom:1.3mm}
+.pubs li{margin-bottom:.7mm;font-size:7.8pt;line-height:1.32}
+.pubs li::before{top:1.2mm}
 .pubs u{text-decoration:underline;text-underline-offset:.5mm}
-.wide{page:wide;padding:3mm 12mm 0 10mm}
+.wide{page:wide;padding:1mm 11mm 0 9mm;font-size:8.5pt;line-height:1.33}
+.wide .entry{margin-bottom:1.9mm}
+.wide .sec{margin-bottom:3.2mm}
+.wide .sec h2{margin-bottom:2.4mm}
+.wide .gdpr{margin-top:2.5mm}
 .wide .tl{margin-left:4mm}
 .gdpr{margin-top:6mm;font-size:7.4pt;font-style:italic;color:var(--muted)}
 </style>
@@ -357,69 +363,47 @@ a{color:inherit;text-decoration:none}
   <h2><span class="ico fas">&#xf1da;</span>Professional experience (2007–2026)</h2>
 
   <div class="entry">
-    <div class="eh"><span class="t">Early Warning System and Disaster Risk Management Researcher</span><span class="d">Since March 2021</span></div>
-    <div class="meta">CIMA Research Foundation, Savona, Italy · Planning and Procedure Department</div>
+    <div class="eh"><span class="t">Early Warning System and Disaster Risk Management Researcher <span class="org">· CIMA Research Foundation, Savona, Italy · Planning and Procedure Department</span></span><span class="d">Since March 2021</span></div>
     <div class="desc">Research on risk prevention and preparedness, with a primary focus on Early Warning Systems and Civil Protection planning for weather-related hazards. The work covers legal, institutional and technical assessments of EWEA systems; capacity development and the integration of early warning into emergency response plans; technical and policy recommendations and EWEA guidelines; and research on integrating climate adaptation into disaster risk management for slow- and sudden-onset hazards. The 20 simulation exercises comprise 11 tabletop exercises, 6 command post exercises, 2 SIMEX and 1 full-scale exercise; details are in the projects above.</div>
   </div>
 
   <div class="entry">
-    <div class="eh"><span class="t">Technical Officer</span><span class="d">2020–2021</span></div>
-    <div class="meta">Integrated Water Management Unit, Veneto Region, Venice, Italy</div>
-    <div class="desc">Italy–Croatia Interreg Project “Change We Care – Climate change on coastal and transitional changing areas: weaving a Cross-Adriatic response”.</div>
-    <ul>
-      <li>General support to work coordination of specific project tasks, including reporting, organization of meetings and communication duties, data collection and analysis.</li>
-      <li>Research activities: morphological assessment of coastal and transitional areas in the Adriatic region; evaluation of climate related risks in the Po River Delta; territorial vulnerability and morphological resilience analysis; evaluation of coastal defence effectiveness.</li>
-      <li>Analysis of climate related risk reduction policies and design of an adaptation plan on the Po River Delta for increasing resilience to climate change.</li>
-    </ul>
+    <div class="eh"><span class="t">Technical Officer <span class="org">· Integrated Water Management Unit, Veneto Region, Venice, Italy</span></span><span class="d">2020–2021</span></div>
+    <div class="desc">Italy–Croatia Interreg Project “Change We Care – Climate change on coastal and transitional changing areas: weaving a Cross-Adriatic response”. Project coordination support (reporting, meetings, communication, data collection and analysis); research on the morphology, vulnerability and resilience of Adriatic coastal and transitional areas, climate-related risks in the Po River Delta and the effectiveness of coastal defences; analysis of risk reduction policies and design of a climate adaptation plan for the Po River Delta.</div>
   </div>
 
   <div class="entry">
-    <div class="eh"><span class="t">Independent Researcher</span><span class="d">2018–2020</span></div>
-    <div class="meta">Berlin, Germany</div>
+    <div class="eh"><span class="t">Independent Researcher <span class="org">· Berlin, Germany</span></span><span class="d">2018–2020</span></div>
     <div class="desc">Project management and students’ supervision at DICAM (Univ. of Trento, Italy) on floating debris in rivers; finalization of research papers with DICAr (Univ. of Pavia, Italy); drafting research projects for fund acquisition with TU Braunschweig, Germany.</div>
   </div>
 
   <div class="entry">
-    <div class="eh"><span class="t">Postdoctoral Researcher in Hydraulics</span><span class="d">2016–2018</span></div>
-    <div class="meta">CERIS – Istituto Superior Técnico, Lisbon, Portugal</div>
-    <div class="desc">European project “Steep Streams: Solid Transport Evaluation and Efficiency in Prevention: Sustainable Techniques of Rational Engineering in Advanced Methods”.</div>
-    <ul>
-      <li>Modelling hydraulic hazard related to the presence of large wood in rivers.</li>
-      <li>Analysis of structural flood mitigation measures against woody debris in steep streams.</li>
-      <li>Analysis of driftwood dynamics: test definition and elaboration of a conceptual model.</li>
-    </ul>
+    <div class="eh"><span class="t">Postdoctoral Researcher in Hydraulics <span class="org">· CERIS – Istituto Superior Técnico, Lisbon, Portugal</span></span><span class="d">2016–2018</span></div>
+    <div class="desc">European project “Steep Streams: Solid Transport Evaluation and Efficiency in Prevention: Sustainable Techniques of Rational Engineering in Advanced Methods”. Modelling of the hydraulic hazard from large wood in rivers; analysis of structural flood mitigation measures against woody debris in steep streams; analysis of driftwood dynamics (test definition and conceptual model).</div>
   </div>
 
   <div class="entry">
-    <div class="eh"><span class="t">Postdoctoral Researcher in Fluid Mechanics</span><span class="d">2015–2016</span></div>
-    <div class="meta">DICAM – University of Trento, Italy</div>
-    <div class="desc">Project on physical modelling of dense snow avalanches and their propagation over a loose bed.</div>
-    <ul>
-      <li>Experimental investigation on granular flows in confined channels.</li>
-      <li>Effects of the boundary conditions and modelling strategies.</li>
-    </ul>
+    <div class="eh"><span class="t">Postdoctoral Researcher in Fluid Mechanics <span class="org">· DICAM – University of Trento, Italy</span></span><span class="d">2015–2016</span></div>
+    <div class="desc">Project on physical modelling of dense snow avalanches and their propagation over a loose bed: experimental investigation of granular flows in confined channels, effects of the boundary conditions and modelling strategies.</div>
   </div>
 
   <div class="entry">
-    <div class="eh"><span class="t">Geohazard Consultant</span><span class="d">Jan–Sept 2012</span></div>
-    <div class="meta">PAT Autonomous Province of Trento, Italy</div>
+    <div class="eh"><span class="t">Geohazard Consultant <span class="org">· PAT Autonomous Province of Trento, Italy</span></span><span class="d">Jan–Sept 2012</span></div>
     <div class="desc">PARAmount (EU project): snow-avalanche hazard and risk assessment for a mountain road; guidelines for hazard mapping along transport infrastructure.</div>
   </div>
 
   <div class="entry">
-    <div class="eh"><span class="t">Geotechnical Research Fellow</span><span class="d">May–Sept 2011</span></div>
-    <div class="meta">DISG – “Sapienza” University of Rome, Italy</div>
+    <div class="eh"><span class="t">Geotechnical Research Fellow <span class="org">· DISG – “Sapienza” University of Rome, Italy</span></span><span class="d">May–Sept 2011</span></div>
     <div class="desc">Analysis of rockslide monitoring data (Torgiovannetto) and correlation with rainfall thresholds for landslide early warning.</div>
   </div>
 
   <div class="entry">
-    <div class="eh"><span class="t">Geotechnical Engineer Intern</span><span class="d">June–Sept 2007</span></div>
-    <div class="meta">Metro B1 scarl., Rome, Italy</div>
+    <div class="eh"><span class="t">Geotechnical Engineer Intern <span class="org">· Metro B1 scarl., Rome, Italy</span></span><span class="d">June–Sept 2007</span></div>
     <div class="desc">Environmental compliance support and sustainable management of excavated soil at the Metro B1 construction site.</div>
   </div>
 </section>
 
-<section class="sec" style="break-before:page;padding-top:3mm">
+<section class="sec">
   <h2><span class="ico fas">&#xf518;</span>Publications and presentations</h2>
   <ul class="pubs">
     <li><u>Meninno, S.</u>, Andreaggi, M., Fanti, S., &amp; Morando, M. (2026). Comparison of operational preparedness for drought risk in the Marittimo Interreg Cooperation Area. 14th Annual Conference of the Italian Society for Climate Sciences (SISC), Bolzano, Italy, 2–4 November 2026. Oral presentation; journal paper in preparation.</li>

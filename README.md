@@ -9,7 +9,7 @@ It contains no software. Every file is a document, and all of them are stored wi
 | File | What it is | Size |
 |---|---|---|
 | `Job details_ Risk-informed Early Action Partnership (REAP) - Consultant Roster.pdf` | Vacancy notice, saved from the IFRC careers site | 5 pp. |
-| `Sabrina_Meninno_cv_30062025.docx` | CV | ~6 pp. |
+| `Sabrina_Meninno_CV_2026-12.docx` | CV (revised December 2026) | ~6 pp. |
 | `Sabrina_Meninno_REAP_Expertise_Statement_v3.docx` | Expertise statement that replaces a cover letter. The call limits it to **2 A4 pages** | 2 pp. |
 | `Workshop_risorse_idriche_report.pdf` | GreenAdapt2Extremes workshop report, in Italian (work sample) | 27 pp. |
 | `Annexes_v2IOC.zip` | 35 deliverables from the EU–IOC / UNDRR Indian Ocean EWEA assessment (work sample) | 49 MB |
@@ -30,7 +30,7 @@ REAP is a partnership hosted by IFRC. Its members come from the climate, humanit
 
 ## 2. Candidate profile (from the CV)
 
-- **Background:** environmental engineer. PhD from the University of Trento (2015) on gravity-driven granular flows. M.Sc. and B.Sc. from Sapienza University of Rome, both cum laude. Over 14 years of research and technical work.
+- **Background:** environmental engineer. PhD from the University of Trento (2015) on gravity-driven granular flows. M.Sc. and B.Sc. from Sapienza University of Rome, both cum laude. Over 15 years of research and technical work.
 - **Career path:**
   - Geotechnics and geohazards: rockslide early warning at Sapienza (2011), snow avalanches for the Province of Trento (2012).
   - Postdoctoral research in fluid mechanics and hydraulics: Trento (2015–16), IST Lisbon (2016–18), then independent researcher in Berlin (2018–20).
@@ -97,26 +97,36 @@ Sabrina Meninno is named in 7 of the annexes. They are the Madagascar and Seyche
 
 This is the GreenAdapt2Extremes report on two stakeholder workshops in the Aosta Valley, held in May 2025 and February 2026. Its title translates as "Water resource use and management and adaptation policies in the Aosta Valley". It covers flood and drought impact webs, a shared 2050 vision for the region (the "Carta di Quart"), 14 priority risks, a multi-criteria analysis of adaptation measures, and a preview of the third workshop on adaptation pathways. One of the measures is better emergency plans and alert procedures.
 
-## 5. Issues to fix before submitting (deadline 18/12/2026)
+## 5. Status before submitting (deadline 18/12/2026)
 
-**Must fix:**
+**Still open:**
 1. **Availability is still a placeholder.** The statement reads "[To be confirmed: short-term / long-term assignments and mission availability.]". The call asks for this directly.
-2. **The CV header has no email.** It reads "Email []". It also mentions LinkedIn but gives no link.
-3. **The project acronym doesn't match.** The CV and statement call the project "IOC-RDMRR", but the project's own documents use "RDRM-IO" (Resilience Building and Disaster Response Management in the Indian Ocean). Pick one name, preferably the official one.
-4. **`Annex_Ch8_2.pdf` is damaged.** It is 15.6 MB but has no cross-reference table or trailer, so standard readers can't open it. Re-export it from the source, or leave it out.
+2. **`Annex_Ch8_2.pdf` is damaged.** It is 15.6 MB but has no cross-reference table or trailer, so standard readers can't open it. Re-export it from the source, or leave it out.
+3. **The workshop report is only in Italian.** If it goes to IFRC, add a one-paragraph English summary.
+4. **The annex bundle is large.** It is 49 MB with 35 files, including EN/FR duplicates. Check the IFRC portal's upload limits. A short set might be enough: the guidance note (D2.3), the Madagascar assessment in English (D3.3), the Madagascar SIMEX report in English (D4.4) and the short briefs (D4.3).
+5. **Optional:** the statement could add a fifth publication, or one line of scope for each of the five consultancies.
 
-**Should fix:**
-
-5. **The CV filename date is out of date.** It is `_30062025`, but the CV includes work from late 2026, such as the November 2026 SISC conference. Rename it, for example to `Sabrina_Meninno_CV_2026-12.docx`.
-6. **The CV publications heading contradicts its first entry.** The heading says "[excluding conferences]", but the first item is a SISC conference presentation.
-7. **Typos in the CV:**
-   - "Support ì the development"
-   - "landlside"
-   - "adaption plan"
-   - "Prof. Prof. Dr. Massimo Grisolia"
-   - "Euleterio Toro" should be "Eleuterio"
-   - The IAHR-WMO stream-gauging course lists the same lecturer as the numerical-methods course above it. This looks like a copy-paste error.
-8. **The country count for PPRD East needs checking.** The statement says "five Eastern Partnership countries", while the CV lists four for phase 4 (Armenia, Azerbaijan, Moldova and Ukraine) and five for phase 3 (adding Georgia). The statement is accurate for both phases together. Just make sure it reads that way.
-9. **The workshop report is only in Italian.** If it goes to IFRC, add a one-paragraph English summary.
-10. **The annex bundle is large.** It is 49 MB with 35 files, including EN/FR duplicates. Check the IFRC portal's upload limits. A short set might be enough: the guidance note (D2.3), the Madagascar assessment in English (D3.3), the Madagascar SIMEX report in English (D4.4) and the short briefs (D4.3).
-11. **Optional:** the statement could add a fifth publication, or one line of scope for each of the five consultancies.
+**Done (December 2026 revision):**
+- **CV and statement now agree:** the CV backs up every claim in the statement, including M&E, the Italian Red Cross collaboration, the IBF protocols, and the Start Network and pre-arranged financing analysis.
+- **Official project name:** both documents now use "RDRM-IO" (EU / Indian Ocean Commission, implemented by UNDRR). The CV entry mentions the September 2024 Madagascar SIMEX.
+- **Layout:**
+  - The page count in the header is automatic, so it no longer shows "5 / 4".
+  - "Relevant projects" now comes right after the profile.
+  - Section headings stay on the same page as the line after them.
+- **CV content:**
+  - New headline: "Environmental Engineer, EWEA and DRM".
+  - "Over 15 years" of experience, in both documents.
+  - Figures for the CIMA role: 17 countries, 20 simulation exercises, more than 70 institutions and actors.
+  - Pre-2012 roles cut to one line each.
+  - Technical skills now lead with early warning–early action.
+  - B.Sc. and M.Sc. advisors removed.
+  - The email link goes to a personal address.
+- **Corrections:**
+  - Typos fixed.
+  - MISA dates corrected to Sept 2022 – July 2023.
+  - Stream-gauging lecturer corrected to Prof. Roberto Ranzi.
+  - Reference formatting fixed, and the PARAmount handbook now credits the project as author.
+  - Date styles standardised.
+  - The publications heading is now "Publications and presentations".
+  - The GDPR line cites Regulation (EU) 2016/679.
+- **File renamed:** the CV is now `Sabrina_Meninno_CV_2026-12.docx`.

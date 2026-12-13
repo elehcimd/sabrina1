@@ -103,7 +103,7 @@ This is the GreenAdapt2Extremes report on two stakeholder workshops in the Aosta
 1. **`Annex_Ch8_2.pdf` is damaged.** It is 15.6 MB but has no cross-reference table or trailer, so standard readers can't open it. Re-export it from the source, or leave it out.
 2. **The workshop report is only in Italian.** If it goes to IFRC, add a one-paragraph English summary.
 3. **The annex bundle is large.** It is 49 MB with 35 files, including EN/FR duplicates. Check the IFRC portal's upload limits. A short set might be enough: the guidance note (D2.3), the Madagascar assessment in English (D3.3), the Madagascar SIMEX report in English (D4.4) and the short briefs (D4.3).
-4. **Optional:** the statement could add a fifth publication, or one line of scope for each of the five consultancies.
+4. **Optional:** the statement could add one line of scope for each of the five consultancies.
 
 **Done (December 2026 revision):**
 - **Statement:**

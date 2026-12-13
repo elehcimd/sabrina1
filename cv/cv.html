@@ -19,14 +19,14 @@
 
 :root{
   --ink:#1c1c1e; --text:#2f2f33; --muted:#5b5b62; --rule:#c7c7cc;
-  --accent:#e2651d; --side:#efeff1; --sidew:28.5%;
+  --accent:#e2651d; --side:#efeff1; --sidew:28.5%; --k:1.09; --kw:1.06;
 }
 @page{
-  size:A4; margin:15mm 0 11mm 0;
+  size:A4; margin:13.5mm 0 9mm 0;
   background:linear-gradient(90deg,var(--side) 0 var(--sidew),#fff var(--sidew));
   @top-center{
     content:"SABRINA MENINNO   \2002  Environmental Engineer, EWEA and DRM, PhD";
-    background:var(--ink); color:#fff; width:100%; height:9mm; margin:0 0 6mm 0;
+    background:var(--ink); color:#fff; width:100%; height:8.5mm; margin:0 0 5mm 0;
     font-family:Montserrat; font-weight:700; font-size:7.5pt; letter-spacing:.14em;
     vertical-align:middle; text-align:center;
   }
@@ -40,7 +40,7 @@
 
 *{box-sizing:border-box}
 html,body{margin:0;padding:0}
-body{font-family:Lato,sans-serif;font-size:8.75pt;line-height:1.35;color:var(--text);
+body{font-family:Lato,sans-serif;font-size:calc(8.75pt * var(--k));line-height:1.32;color:var(--text);
   -webkit-print-color-adjust:exact;print-color-adjust:exact}
 a{color:inherit;text-decoration:none}
 .fas{font-family:FAS;font-weight:900;font-style:normal}
@@ -48,64 +48,70 @@ a{color:inherit;text-decoration:none}
 .fab{font-family:FAB;font-weight:400;font-style:normal}
 
 /* ---------- hero ---------- */
-.hero{position:relative;height:47mm;background:var(--ink);color:#fff}
-.hero .who{position:absolute;left:calc(var(--sidew) + 9mm);top:11mm;right:10mm}
-.hero h1{margin:0;font-family:Montserrat;font-weight:800;font-size:27pt;letter-spacing:.035em;line-height:1}
-.hero .role{margin-top:2.2mm;font-size:12.5pt;font-weight:400}
-.hero .tag{margin-top:4.2mm;font-family:Montserrat;font-weight:700;font-size:7.3pt;letter-spacing:.17em;color:var(--accent)}
-.hero .bar{position:absolute;left:var(--sidew);right:0;bottom:-2.2mm;height:2.2mm;background:var(--accent)}
-.photo{position:absolute;left:6.5mm;top:22mm;width:49mm;height:49mm;border-radius:50%;
+.hero{position:relative;height:33mm;background:var(--ink);color:#fff}
+.hero .who{position:absolute;left:calc(var(--sidew) + 6.5mm);top:6.5mm;right:8mm}
+.hero h1{margin:0;font-family:Montserrat;font-weight:800;font-size:23pt;letter-spacing:.035em;line-height:1}
+.hero .role{margin-top:1.6mm;font-size:11.5pt;font-weight:400}
+.hero .tag{margin-top:3mm;font-family:Montserrat;font-weight:700;font-size:calc(7.3pt * var(--k));letter-spacing:.17em;color:var(--accent)}
+.hero .bar{position:absolute;left:var(--sidew);right:0;bottom:-1.8mm;height:1.8mm;background:var(--accent)}
+.photo{position:absolute;left:9.5mm;top:8mm;width:40mm;height:40mm;border-radius:50%;
   border:1.2mm solid #fff;overflow:hidden;background:#ddd;z-index:3;box-shadow:0 .4mm 1.2mm rgba(0,0,0,.25)}
 .photo img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
 
 /* ---------- columns ---------- */
 .cols{display:grid;grid-template-columns:var(--sidew) calc(100% - var(--sidew))}
-.side{padding:31mm 6.5mm 0 7.5mm;font-size:8.1pt;line-height:1.36}
-.main{padding:8mm 10mm 0 5.5mm}
+.side{padding:19mm 5.5mm 0 6.5mm;font-size:calc(8.1pt * var(--k));line-height:1.36}
+.main{padding:6mm 8mm 0 3mm}
 
 /* sidebar */
-.side h3{font-family:Montserrat;font-weight:800;font-size:7.4pt;letter-spacing:.14em;text-transform:uppercase;
-  color:var(--ink);margin:6.5mm 0 2.4mm;padding-bottom:1.6mm;border-bottom:.3mm solid #9a9aa0;width:88%;break-after:avoid}
+.side h3{font-family:Montserrat;font-weight:800;font-size:calc(7.4pt * var(--k));letter-spacing:.14em;text-transform:uppercase;
+  color:var(--ink);margin:5mm 0 2mm;padding-bottom:1.3mm;border-bottom:.3mm solid #9a9aa0;width:88%;break-after:avoid}
 .side h3.big{font-size:12.5pt;letter-spacing:.12em;border:0;margin-top:0;padding-bottom:0;margin-bottom:2.6mm}
 .side ul{list-style:none;margin:0;padding:0}
-.side li{position:relative;padding-left:3.4mm;margin:0 0 1.15mm;break-inside:avoid}
+.side li{position:relative;padding-left:3.4mm;margin:0 0 .9mm;break-inside:avoid}
 .side li::before{content:"";position:absolute;left:.3mm;top:1.55mm;width:1.25mm;height:1.25mm;border-radius:50%;background:var(--accent)}
 .side .contact li{padding-left:6mm;margin-bottom:2mm}
 .side .contact li::before{display:none}
-.side .contact i{position:absolute;left:0;top:.2mm;color:var(--accent);font-size:8pt;width:4.2mm;text-align:center}
+.side .contact i{position:absolute;left:0;top:.2mm;color:var(--accent);font-size:calc(8pt * var(--k));width:4.2mm;text-align:center}
 .side .grp{margin:0 0 2.2mm;break-inside:avoid}
-.side .grp b{display:block;color:var(--ink);font-size:8pt}
-.side .small{display:block;color:var(--muted);font-size:7.5pt;line-height:1.3;margin-top:.3mm}
+.side .grp b{display:block;color:var(--ink);font-size:calc(8pt * var(--k))}
+.side .small{display:block;color:var(--muted);font-size:calc(7.5pt * var(--k));line-height:1.3;margin-top:.3mm}
 .side b{color:var(--ink)}
 .nw{white-space:nowrap}
 
 /* main sections + timeline */
-.tl{position:relative;margin-left:4mm;padding-left:8mm;border-left:.3mm solid var(--rule)}
-.sec{position:relative;margin-bottom:5mm}
-.sec h2{position:relative;margin:0 0 3.2mm;padding:1.6mm 0 2mm;border-bottom:.35mm solid #3a3a3e;
-  font-family:Montserrat;font-weight:800;font-size:12.2pt;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);break-after:avoid}
-.sec h2 .ico{position:absolute;left:-12.1mm;top:0;width:8mm;height:8mm;border-radius:50%;background:var(--accent);
-  color:#fff;font-size:8.5pt;display:flex;align-items:center;justify-content:center}
-.p{margin:0 0 2.2mm}
-.entry{position:relative;margin:0 0 3.1mm}
-.entry::before{content:"";position:absolute;left:-9.45mm;top:.95mm;width:2.4mm;height:2.4mm;border-radius:50%;
+.tl{position:relative;margin-left:3.5mm;padding-left:5.5mm;border-left:.3mm solid var(--rule)}
+.sec{position:relative;margin-bottom:3.6mm}
+.sec h2{position:relative;margin:0 0 2.6mm;padding:1.6mm 0 1.6mm;border-bottom:.35mm solid #3a3a3e;
+  font-family:Montserrat;font-weight:800;font-size:11.5pt;letter-spacing:.12em;text-transform:uppercase;color:var(--ink);break-after:avoid}
+.sec h2 .ico{position:absolute;left:-8.9mm;top:.6mm;width:6.5mm;height:6.5mm;border-radius:50%;background:var(--accent);
+  color:#fff;font-size:calc(7pt * var(--k));display:flex;align-items:center;justify-content:center}
+.p{margin:0 0 1.7mm}
+.entry{position:relative;margin:0 0 2.3mm}
+.entry::before{content:"";position:absolute;left:-6.85mm;top:.95mm;width:2.4mm;height:2.4mm;border-radius:50%;
   background:#fff;border:.35mm solid var(--accent)}
 .eh{display:flex;justify-content:space-between;align-items:baseline;gap:3mm;break-after:avoid}
-.eh .t{font-weight:700;color:var(--ink);font-size:9.3pt}
-.eh .d{font-weight:700;color:var(--accent);font-size:8.6pt;white-space:nowrap}
+.eh .t{font-weight:700;color:var(--ink);font-size:calc(9.3pt * var(--k))}
+.eh .d{font-weight:700;color:var(--accent);font-size:calc(8.6pt * var(--k));white-space:nowrap}
 .tags{display:flex;gap:1.2mm;flex-wrap:nowrap;white-space:nowrap}
 .tags span{font-family:Montserrat;font-weight:700;font-size:5.6pt;letter-spacing:.06em;color:var(--accent);
   border:.3mm solid var(--accent);border-radius:2mm;padding:.15mm 1.3mm;line-height:1.5}
-.meta{font-style:italic;color:var(--muted);font-size:8.4pt;margin:.3mm 0 .6mm;break-after:avoid}
-.desc{margin:.2mm 0 .8mm}
+.eh .org{font-weight:400;font-style:italic;color:var(--muted);font-size:calc(8.4pt * var(--k))}
+.meta{font-style:italic;color:var(--muted);font-size:calc(8.4pt * var(--k));margin:.1mm 0 .3mm;break-after:avoid}
+.desc{margin:.1mm 0 .5mm}
 .main ul,.wide ul{list-style:none;margin:.6mm 0 0;padding:0}
-.main li,.wide li{position:relative;padding-left:4mm;margin:0 0 .9mm;break-inside:avoid}
-.main li::before,.wide li::before{content:"";position:absolute;left:.6mm;top:1.5mm;width:1.35mm;height:1.35mm;border-radius:50%;background:var(--accent)}
-.pubs li{margin-bottom:1.3mm}
+.main li,.wide li{position:relative;padding-left:3.4mm;margin:0 0 .55mm;break-inside:avoid}
+.main li::before,.wide li::before{content:"";position:absolute;left:.3mm;top:.5em;width:1.35mm;height:1.35mm;border-radius:50%;background:var(--accent)}
+.pubs li{margin-bottom:.45mm;font-size:calc(7.8pt * var(--k));line-height:1.32}
+
 .pubs u{text-decoration:underline;text-underline-offset:.5mm}
-.wide{page:wide;padding:3mm 12mm 0 10mm}
-.wide .tl{margin-left:4mm}
-.gdpr{margin-top:6mm;font-size:7.4pt;font-style:italic;color:var(--muted)}
+.wide{--k:var(--kw);page:wide;padding:0 8mm 0 5mm;font-size:calc(8.5pt * var(--k));line-height:1.3}
+.wide .entry{margin-bottom:1.5mm}
+.wide .sec{margin-bottom:3.2mm}
+.wide .sec h2{margin-bottom:2.4mm}
+.wide .gdpr{margin-top:2.5mm}
+
+.gdpr{margin-top:6mm;font-size:calc(7.4pt * var(--k));font-style:italic;color:var(--muted)}
 </style>
 </head>
 <body>
@@ -357,69 +363,47 @@ a{color:inherit;text-decoration:none}
   <h2><span class="ico fas">&#xf1da;</span>Professional experience (2007–2026)</h2>
 
   <div class="entry">
-    <div class="eh"><span class="t">Early Warning System and Disaster Risk Management Researcher</span><span class="d">Since March 2021</span></div>
-    <div class="meta">CIMA Research Foundation, Savona, Italy · Planning and Procedure Department</div>
+    <div class="eh"><span class="t">Early Warning System and Disaster Risk Management Researcher <span class="org">· CIMA Research Foundation, Savona, Italy · Planning and Procedure Department</span></span><span class="d">Since March 2021</span></div>
     <div class="desc">Research on risk prevention and preparedness, with a primary focus on Early Warning Systems and Civil Protection planning for weather-related hazards. The work covers legal, institutional and technical assessments of EWEA systems; capacity development and the integration of early warning into emergency response plans; technical and policy recommendations and EWEA guidelines; and research on integrating climate adaptation into disaster risk management for slow- and sudden-onset hazards. The 20 simulation exercises comprise 11 tabletop exercises, 6 command post exercises, 2 SIMEX and 1 full-scale exercise; details are in the projects above.</div>
   </div>
 
   <div class="entry">
-    <div class="eh"><span class="t">Technical Officer</span><span class="d">2020–2021</span></div>
-    <div class="meta">Integrated Water Management Unit, Veneto Region, Venice, Italy</div>
-    <div class="desc">Italy–Croatia Interreg Project “Change We Care – Climate change on coastal and transitional changing areas: weaving a Cross-Adriatic response”.</div>
-    <ul>
-      <li>General support to work coordination of specific project tasks, including reporting, organization of meetings and communication duties, data collection and analysis.</li>
-      <li>Research activities: morphological assessment of coastal and transitional areas in the Adriatic region; evaluation of climate related risks in the Po River Delta; territorial vulnerability and morphological resilience analysis; evaluation of coastal defence effectiveness.</li>
-      <li>Analysis of climate related risk reduction policies and design of an adaptation plan on the Po River Delta for increasing resilience to climate change.</li>
-    </ul>
+    <div class="eh"><span class="t">Technical Officer <span class="org">· Integrated Water Management Unit, Veneto Region, Venice, Italy</span></span><span class="d">2020–2021</span></div>
+    <div class="desc">Italy–Croatia Interreg Project “Change We Care – Climate change on coastal and transitional changing areas: weaving a Cross-Adriatic response”. Project coordination support (reporting, meetings, communication, data collection and analysis); research on the morphology, vulnerability and resilience of Adriatic coastal and transitional areas, climate-related risks in the Po River Delta and the effectiveness of coastal defences; analysis of risk reduction policies and design of a climate adaptation plan for the Po River Delta.</div>
   </div>
 
   <div class="entry">
-    <div class="eh"><span class="t">Independent Researcher</span><span class="d">2018–2020</span></div>
-    <div class="meta">Berlin, Germany</div>
+    <div class="eh"><span class="t">Independent Researcher <span class="org">· Berlin, Germany</span></span><span class="d">2018–2020</span></div>
     <div class="desc">Project management and students’ supervision at DICAM (Univ. of Trento, Italy) on floating debris in rivers; finalization of research papers with DICAr (Univ. of Pavia, Italy); drafting research projects for fund acquisition with TU Braunschweig, Germany.</div>
   </div>
 
   <div class="entry">
-    <div class="eh"><span class="t">Postdoctoral Researcher in Hydraulics</span><span class="d">2016–2018</span></div>
-    <div class="meta">CERIS – Istituto Superior Técnico, Lisbon, Portugal</div>
-    <div class="desc">European project “Steep Streams: Solid Transport Evaluation and Efficiency in Prevention: Sustainable Techniques of Rational Engineering in Advanced Methods”.</div>
-    <ul>
-      <li>Modelling hydraulic hazard related to the presence of large wood in rivers.</li>
-      <li>Analysis of structural flood mitigation measures against woody debris in steep streams.</li>
-      <li>Analysis of driftwood dynamics: test definition and elaboration of a conceptual model.</li>
-    </ul>
+    <div class="eh"><span class="t">Postdoctoral Researcher in Hydraulics <span class="org">· CERIS – Istituto Superior Técnico, Lisbon, Portugal</span></span><span class="d">2016–2018</span></div>
+    <div class="desc">European project “Steep Streams: Solid Transport Evaluation and Efficiency in Prevention: Sustainable Techniques of Rational Engineering in Advanced Methods”. Modelling of the hydraulic hazard from large wood in rivers; analysis of structural flood mitigation measures against woody debris in steep streams; analysis of driftwood dynamics (test definition and conceptual model).</div>
   </div>
 
   <div class="entry">
-    <div class="eh"><span class="t">Postdoctoral Researcher in Fluid Mechanics</span><span class="d">2015–2016</span></div>
-    <div class="meta">DICAM – University of Trento, Italy</div>
-    <div class="desc">Project on physical modelling of dense snow avalanches and their propagation over a loose bed.</div>
-    <ul>
-      <li>Experimental investigation on granular flows in confined channels.</li>
-      <li>Effects of the boundary conditions and modelling strategies.</li>
-    </ul>
+    <div class="eh"><span class="t">Postdoctoral Researcher in Fluid Mechanics <span class="org">· DICAM – University of Trento, Italy</span></span><span class="d">2015–2016</span></div>
+    <div class="desc">Project on physical modelling of dense snow avalanches and their propagation over a loose bed: experimental investigation of granular flows in confined channels, effects of the boundary conditions and modelling strategies.</div>
   </div>
 
   <div class="entry">
-    <div class="eh"><span class="t">Geohazard Consultant</span><span class="d">Jan–Sept 2012</span></div>
-    <div class="meta">PAT Autonomous Province of Trento, Italy</div>
+    <div class="eh"><span class="t">Geohazard Consultant <span class="org">· PAT Autonomous Province of Trento, Italy</span></span><span class="d">Jan–Sept 2012</span></div>
     <div class="desc">PARAmount (EU project): snow-avalanche hazard and risk assessment for a mountain road; guidelines for hazard mapping along transport infrastructure.</div>
   </div>
 
   <div class="entry">
-    <div class="eh"><span class="t">Geotechnical Research Fellow</span><span class="d">May–Sept 2011</span></div>
-    <div class="meta">DISG – “Sapienza” University of Rome, Italy</div>
+    <div class="eh"><span class="t">Geotechnical Research Fellow <span class="org">· DISG – “Sapienza” University of Rome, Italy</span></span><span class="d">May–Sept 2011</span></div>
     <div class="desc">Analysis of rockslide monitoring data (Torgiovannetto) and correlation with rainfall thresholds for landslide early warning.</div>
   </div>
 
   <div class="entry">
-    <div class="eh"><span class="t">Geotechnical Engineer Intern</span><span class="d">June–Sept 2007</span></div>
-    <div class="meta">Metro B1 scarl., Rome, Italy</div>
+    <div class="eh"><span class="t">Geotechnical Engineer Intern <span class="org">· Metro B1 scarl., Rome, Italy</span></span><span class="d">June–Sept 2007</span></div>
     <div class="desc">Environmental compliance support and sustainable management of excavated soil at the Metro B1 construction site.</div>
   </div>
 </section>
 
-<section class="sec" style="break-before:page;padding-top:3mm">
+<section class="sec">
   <h2><span class="ico fas">&#xf518;</span>Publications and presentations</h2>
   <ul class="pubs">
     <li><u>Meninno, S.</u>, Andreaggi, M., Fanti, S., &amp; Morando, M. (2026). Comparison of operational preparedness for drought risk in the Marittimo Interreg Cooperation Area. 14th Annual Conference of the Italian Society for Climate Sciences (SISC), Bolzano, Italy, 2–4 November 2026. Oral presentation; journal paper in preparation.</li>

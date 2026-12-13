@@ -10,6 +10,7 @@ It contains no software. Every file is a document, and all of them are stored wi
 |---|---|---|
 | `Job details_ Risk-informed Early Action Partnership (REAP) - Consultant Roster.pdf` | Vacancy notice, saved from the IFRC careers site | 5 pp. |
 | `Sabrina_Meninno_CV_2026-12.docx` | CV (revised December 2026) | ~6 pp. |
+| `cv/Sabrina_Meninno_CV.pdf` | Redesigned CV with the same content: dark header, sidebar, timeline. Source is `cv/cv.html`; rebuild with `node cv/build.js` (needs Playwright) | 5 pp. |
 | `Sabrina_Meninno_REAP_Expertise_Statement_v3.docx` | Expertise statement that replaces a cover letter. The call limits it to **2 A4 pages** | 2 pp. |
 | `Workshop_risorse_idriche_report.pdf` | GreenAdapt2Extremes workshop report, in Italian (work sample) | 27 pp. |
 | `Annexes_v2IOC.zip` | 35 deliverables from the EU–IOC / UNDRR Indian Ocean EWEA assessment (work sample) | 49 MB |

@@ -108,7 +108,7 @@ This is the GreenAdapt2Extremes report on two stakeholder workshops in the Aosta
 **Done (December 2026 revision):**
 - **Statement:**
   - Availability now reads "Available for both short-term and long-term assignments, home-based, with availability for missions."
-  - It now cites the CV's figures (17 countries, 20 simulation exercises, more than 70 institutions).
+  - It now cites the CV's figures (18 countries, 20 simulation exercises, more than 70 institutions).
   - IT-Alert replaces GreenAdapt2Extremes in the key projects.
   - PPRD East now covers six countries.
   - Five publications.
@@ -121,7 +121,7 @@ This is the GreenAdapt2Extremes report on two stakeholder workshops in the Aosta
 - **CV content:**
   - New headline: "Environmental Engineer, EWEA and DRM".
   - "Over 15 years" of experience, in both documents.
-  - Figures for the CIMA role: 17 countries, 20 simulation exercises, more than 70 institutions and actors.
+  - Figures for the CIMA role: 18 countries, 20 simulation exercises, more than 70 institutions and actors.
   - Pre-2012 roles cut to one line each.
   - Technical skills now lead with early warning–early action.
   - B.Sc. and M.Sc. advisors removed.

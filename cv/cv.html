@@ -1,0 +1,443 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sabrina Meninno – CV</title>
+<style>
+@font-face{font-family:Lato;font-weight:400;font-style:normal;src:url(fonts/lato-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Lato;font-weight:400;font-style:italic;src:url(fonts/lato-latin-400-italic.woff2) format("woff2")}
+@font-face{font-family:Lato;font-weight:700;font-style:normal;src:url(fonts/lato-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:Lato;font-weight:700;font-style:italic;src:url(fonts/lato-latin-700-italic.woff2) format("woff2")}
+@font-face{font-family:Montserrat;font-weight:400;src:url(fonts/montserrat-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Montserrat;font-weight:500;src:url(fonts/montserrat-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:Montserrat;font-weight:600;src:url(fonts/montserrat-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:Montserrat;font-weight:700;src:url(fonts/montserrat-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:Montserrat;font-weight:800;src:url(fonts/montserrat-latin-800-normal.woff2) format("woff2")}
+@font-face{font-family:FAS;font-weight:900;src:url(fonts/fa-solid-900.woff2) format("woff2")}
+@font-face{font-family:FAR;font-weight:400;src:url(fonts/fa-regular-400.woff2) format("woff2")}
+@font-face{font-family:FAB;font-weight:400;src:url(fonts/fa-brands-400.woff2) format("woff2")}
+
+:root{
+  --ink:#1c1c1e; --text:#2f2f33; --muted:#5b5b62; --rule:#c7c7cc;
+  --accent:#e2651d; --side:#efeff1; --sidew:28.5%;
+}
+@page{
+  size:A4; margin:15mm 0 11mm 0;
+  background:linear-gradient(90deg,var(--side) 0 var(--sidew),#fff var(--sidew));
+  @top-center{
+    content:"SABRINA MENINNO   \2002  Environmental Engineer, EWEA and DRM, PhD";
+    background:var(--ink); color:#fff; width:100%; height:9mm; margin:0 0 6mm 0;
+    font-family:Montserrat; font-weight:700; font-size:7.5pt; letter-spacing:.14em;
+    vertical-align:middle; text-align:center;
+  }
+  @bottom-right{
+    content:counter(page) " / " counter(pages);
+    font-family:Lato; font-size:7pt; color:#8a8a90; padding-right:12mm; vertical-align:middle;
+  }
+}
+@page:first{ margin-top:0; @top-center{content:none; background:none} }
+@page wide{ background:#fff }
+
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:Lato,sans-serif;font-size:8.75pt;line-height:1.35;color:var(--text);
+  -webkit-print-color-adjust:exact;print-color-adjust:exact}
+a{color:inherit;text-decoration:none}
+.fas{font-family:FAS;font-weight:900;font-style:normal}
+.far{font-family:FAR;font-weight:400;font-style:normal}
+.fab{font-family:FAB;font-weight:400;font-style:normal}
+
+/* ---------- hero ---------- */
+.hero{position:relative;height:47mm;background:var(--ink);color:#fff}
+.hero .who{position:absolute;left:calc(var(--sidew) + 9mm);top:11mm;right:10mm}
+.hero h1{margin:0;font-family:Montserrat;font-weight:800;font-size:27pt;letter-spacing:.035em;line-height:1}
+.hero .role{margin-top:2.2mm;font-size:12.5pt;font-weight:400}
+.hero .tag{margin-top:4.2mm;font-family:Montserrat;font-weight:700;font-size:7.3pt;letter-spacing:.17em;color:var(--accent)}
+.hero .bar{position:absolute;left:var(--sidew);right:0;bottom:-2.2mm;height:2.2mm;background:var(--accent)}
+.photo{position:absolute;left:6.5mm;top:22mm;width:49mm;height:49mm;border-radius:50%;
+  border:1.2mm solid #fff;overflow:hidden;background:#ddd;z-index:3;box-shadow:0 .4mm 1.2mm rgba(0,0,0,.25)}
+.photo img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+
+/* ---------- columns ---------- */
+.cols{display:grid;grid-template-columns:var(--sidew) calc(100% - var(--sidew))}
+.side{padding:31mm 6.5mm 0 7.5mm;font-size:8.1pt;line-height:1.36}
+.main{padding:8mm 10mm 0 5.5mm}
+
+/* sidebar */
+.side h3{font-family:Montserrat;font-weight:800;font-size:7.4pt;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--ink);margin:6.5mm 0 2.4mm;padding-bottom:1.6mm;border-bottom:.3mm solid #9a9aa0;width:88%;break-after:avoid}
+.side h3.big{font-size:12.5pt;letter-spacing:.12em;border:0;margin-top:0;padding-bottom:0;margin-bottom:2.6mm}
+.side ul{list-style:none;margin:0;padding:0}
+.side li{position:relative;padding-left:3.4mm;margin:0 0 1.15mm;break-inside:avoid}
+.side li::before{content:"";position:absolute;left:.3mm;top:1.55mm;width:1.25mm;height:1.25mm;border-radius:50%;background:var(--accent)}
+.side .contact li{padding-left:6mm;margin-bottom:2mm}
+.side .contact li::before{display:none}
+.side .contact i{position:absolute;left:0;top:.2mm;color:var(--accent);font-size:8pt;width:4.2mm;text-align:center}
+.side .grp{margin:0 0 2.2mm;break-inside:avoid}
+.side .grp b{display:block;color:var(--ink);font-size:8pt}
+.side .small{display:block;color:var(--muted);font-size:7.5pt;line-height:1.3;margin-top:.3mm}
+.side b{color:var(--ink)}
+.nw{white-space:nowrap}
+
+/* main sections + timeline */
+.tl{position:relative;margin-left:4mm;padding-left:8mm;border-left:.3mm solid var(--rule)}
+.sec{position:relative;margin-bottom:5mm}
+.sec h2{position:relative;margin:0 0 3.2mm;padding:1.6mm 0 2mm;border-bottom:.35mm solid #3a3a3e;
+  font-family:Montserrat;font-weight:800;font-size:12.2pt;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);break-after:avoid}
+.sec h2 .ico{position:absolute;left:-12.1mm;top:0;width:8mm;height:8mm;border-radius:50%;background:var(--accent);
+  color:#fff;font-size:8.5pt;display:flex;align-items:center;justify-content:center}
+.p{margin:0 0 2.2mm}
+.entry{position:relative;margin:0 0 3.1mm}
+.entry::before{content:"";position:absolute;left:-9.45mm;top:.95mm;width:2.4mm;height:2.4mm;border-radius:50%;
+  background:#fff;border:.35mm solid var(--accent)}
+.eh{display:flex;justify-content:space-between;align-items:baseline;gap:3mm;break-after:avoid}
+.eh .t{font-weight:700;color:var(--ink);font-size:9.3pt}
+.eh .d{font-weight:700;color:var(--accent);font-size:8.6pt;white-space:nowrap}
+.tags{display:flex;gap:1.2mm;flex-wrap:nowrap;white-space:nowrap}
+.tags span{font-family:Montserrat;font-weight:700;font-size:5.6pt;letter-spacing:.06em;color:var(--accent);
+  border:.3mm solid var(--accent);border-radius:2mm;padding:.15mm 1.3mm;line-height:1.5}
+.meta{font-style:italic;color:var(--muted);font-size:8.4pt;margin:.3mm 0 .6mm;break-after:avoid}
+.desc{margin:.2mm 0 .8mm}
+.main ul,.wide ul{list-style:none;margin:.6mm 0 0;padding:0}
+.main li,.wide li{position:relative;padding-left:4mm;margin:0 0 .9mm;break-inside:avoid}
+.main li::before,.wide li::before{content:"";position:absolute;left:.6mm;top:1.5mm;width:1.35mm;height:1.35mm;border-radius:50%;background:var(--accent)}
+.pubs li{margin-bottom:1.3mm}
+.pubs u{text-decoration:underline;text-underline-offset:.5mm}
+.wide{page:wide;padding:3mm 12mm 0 10mm}
+.wide .tl{margin-left:4mm}
+.gdpr{margin-top:6mm;font-size:7.4pt;font-style:italic;color:var(--muted)}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="who">
+    <h1>SABRINA MENINNO</h1>
+    <div class="role">Environmental Engineer, EWEA and DRM, PhD</div>
+    <div class="tag">EARLY WARNING · EARLY ACTION · DISASTER RISK MANAGEMENT</div>
+  </div>
+  <div class="bar"></div>
+  <div class="photo"><img src="photo.jpg" alt="Sabrina Meninno"></div>
+</header>
+
+<div class="cols">
+<!-- =================== SIDEBAR =================== -->
+<aside class="side">
+  <h3 class="big">Contact</h3>
+  <ul class="contact">
+    <li><i class="far">&#xf0e0;</i><a href="mailto:meninno.sabrina@gmail.com">meninno.sabrina@gmail.com</a></li>
+    <li><i class="fas">&#xf3c5;</i>Trento, Italy</li>
+    <li><i class="fab">&#xf08c;</i><a href="https://www.linkedin.com/in/sabrinameninno/">linkedin.com/in/sabrinameninno</a></li>
+  </ul>
+
+  <h3>Practice areas</h3>
+  <ul>
+    <li>EWEA system assessment</li>
+    <li>Anticipatory action &amp; preparedness</li>
+    <li>Simulation exercises (TTX, CPX, SIMEX, FSX)</li>
+    <li>EWEA policy &amp; institutional arrangements</li>
+    <li>Impact-based forecasting</li>
+    <li>EWEA monitoring &amp; evaluation</li>
+    <li>Drought &amp; flood risk governance</li>
+    <li>Climate adaptation pathways</li>
+    <li>Hydrometeorological hazard &amp; risk assessment</li>
+    <li>GIS &amp; climate risk analysis</li>
+  </ul>
+
+  <h3>Education</h3>
+  <ul>
+    <li><b>PhD, Environmental Engineering</b>, University of Trento, Italy, <span class="nw">2010–2015</span>
+      <span class="small">Dissertation: “Mechanics of dry granular flows driven by gravity”. Advisors: Prof. Dr. Aronne Armanini, Prof. Dr. Michele Larcher. Centre for Advanced Studies on Hydrogeological Risk in Mountain Areas, DICAM.</span></li>
+    <li><b>MSc, Environmental and Land Engineering</b> (cum laude), “Sapienza” University of Rome, Italy, <span class="nw">2007–2010</span>
+      <span class="small">Thesis: “Design and verification of an elasto-plastic constitutive relationship with plastic hardening for a soft rock (calcarenite)”. Dep. of Structural and Geotechnical Engineering (DISG).</span></li>
+    <li><b>BSc, Environmental and Land Engineering</b> (cum laude), “Sapienza” University of Rome, Italy, <span class="nw">2004–2007</span>
+      <span class="small">Thesis: “Waste production and disposal in the construction works for a tube-line”. Dep. of Civil and Environmental Engineering (DICEA).</span></li>
+  </ul>
+
+  <h3>Languages</h3>
+  <ul>
+    <li>Italian (native)</li>
+    <li>English (fluent)</li>
+    <li>German (B2)</li>
+    <li>Portuguese (A2)</li>
+  </ul>
+
+  <h3>Countries (18)</h3>
+  <p style="margin:0">Albania, Armenia, Azerbaijan, Belarus, France, Georgia, Italy (Aosta Valley, Liguria, Marche, Sardinia, Tuscany), Kosovo, Madagascar, Mauritius, Moldova, Montenegro, North Macedonia, Serbia, Seychelles, Türkiye, Ukraine, Viet Nam</p>
+
+  <h3>Technical skills</h3>
+  <div class="grp"><b>Data science</b>Machine learning; scikit-learn, Rasterio, GeoPandas, JupyterLab, pandas, NumPy, OpenCV, Docker, Python, MATLAB, R</div>
+  <div class="grp"><b>Software applications</b>GIS, SWMM, HEC-RAS, MS Office, web-conferencing</div>
+  <div class="grp"><b>Laboratory</b>Design of physical models and experimental set-ups, data acquisition and statistical analysis</div>
+
+  <h3>Training courses</h3>
+  <ul>
+    <li><b>Adaptation and sustainable risk management</b> (2022)
+      <span class="small">Future Earth Research School (FERS), CMCC; Course Director: Prof. Dr. Daniela Jacob. Global and regional climate change (CC) processes and extremes; georisks and CC-induced hydro-meteorological hazards; CC impacts on health, well-being and infrastructure; adaptation and risk management.</span></li>
+    <li><b>Machine learning and data science</b> (2019)
+      <span class="small">Feature engineering, regression and classification (linear and logistic regression, decision trees, random forests), neural networks and deep learning, clustering, optimization and evaluation.</span></li>
+    <li><b>Granular flows</b> (2013)
+      <span class="small">Summer school on granular flows and sediment transport. Lecturers: Prof. Aronne Armanini and Giorgio Rosatti, DICAM, University of Trento.</span></li>
+    <li><b>Advanced numerical methods for free-surface hydrodynamics</b> (2011)
+      <span class="small">Lecturer: Prof. Vincenzo Casulli, DICAM, University of Trento.</span></li>
+    <li><b>Advanced numerical methods for hyperbolic equations and applications</b> (2011)
+      <span class="small">Lecturer: Prof. Eleuterio Toro, DICAM, University of Trento.</span></li>
+    <li><b>1st IAHR/WMO/IAHS Training Course on Stream Gauging</b> (2011)
+      <span class="small">Lecturer: Prof. Roberto Ranzi, University of Brescia; Brescia, Italy, 6–9 September.</span></li>
+  </ul>
+
+  <h3>Teaching</h3>
+  <ul>
+    <li><b>Teaching assistant</b> (Feb. 2015)<span class="small">Principles of fluid mechanics and hydraulic works. Undergraduate course, B.Sc. Civil and Environmental Engineering, DICAM, University of Trento.</span></li>
+    <li><b>Tutor</b> (2012–2016)<span class="small">Fluid mechanics. Undergraduate course, DICAM, University of Trento.</span></li>
+    <li><b>Thesis supervisor and co-supervisor</b> (2012–2019)<span class="small">Co-supervised 2 undergraduate and 3 master’s students (Environmental and Land Engineering), University of Trento. Supervised 2 graduate students on “Characterization of wood retention structures”, CERIS, Istituto Superior Técnico, Lisbon.</span></li>
+  </ul>
+
+  <h3>Awards &amp; certifications</h3>
+  <ul>
+    <li>2019 Goethe-Zertifikat B2, <span class="nw">Number 2012-AB2A-0000382574</span></li>
+    <li>2010 Award: “Percorso di eccellenza”, reward for academic achievements during the Master</li>
+    <li>2010 Professional Engineering Licence (Esame di Stato), Rome</li>
+    <li>Driving licence B</li>
+  </ul>
+</aside>
+
+<!-- =================== MAIN =================== -->
+<main class="main">
+<div class="tl">
+
+<section class="sec">
+  <h2><span class="ico fas">&#xf007;</span>Background</h2>
+  <p class="p">Sabrina is an environmental engineer (PhD) specialising in water-related risks and geohazards, with over 15 years of research and technical experience in disaster risk management, encompassing physical modelling, risk assessment and civil protection planning.</p>
+  <p class="p">Since 2021 her work has focused on Early Warning Systems and Early Warning–Early Action (EWEA) approaches within international cooperation programmes (DG ECHO, UNDRR, AICS), including the design and validation of assessment methodologies, institutional and operational arrangements for early action, and preparedness planning. She has worked in 18 countries and designed, facilitated and evaluated 20 simulation exercises involving more than 70 institutions.</p>
+  <p class="p">She is experienced in facilitating multi-stakeholder consultations across the warning value chain, engaging hydrometeorological services, civil protection authorities, river basin agencies and humanitarian actors, and skilled in translating technical and scientific analysis into policy recommendations, operational guidance and climate adaptation strategies. Multi-hazard background spanning floods, droughts, wildfires, snow avalanches and landslides.</p>
+</section>
+
+<section class="sec">
+  <h2><span class="ico fas">&#xf0b1;</span>Notable projects (2021–2026)</h2>
+
+  <div class="entry">
+    <div class="eh"><span class="t">PPRD East 4</span><span class="tags"><span>EWEA</span><span>TTX</span><span>IBF</span></span></div>
+    <div class="meta">DG ECHO · Deputy Team Leader and WP lead on Early Warning Systems · 2025–ongoing</div>
+    <div class="desc">Prevention, Preparedness and Response to Natural and Man-made Disasters in the Eastern Partnership countries, phase 4.</div>
+    <ul>
+      <li>Joint oversight of programme implementation and coordination.</li>
+      <li>Enhancement of EWEA operational workflows and their integration into national emergency preparedness frameworks across Armenia, Azerbaijan, Moldova and Ukraine, through institutional partnerships, development of SOPs and national tabletop exercises (TTXs) to test operational readiness.</li>
+      <li>Monitoring and evaluation of EWEA activities, linking exercise outcomes to programme task and progress indicators.</li>
+      <li>Support to capacity development in impact-based forecasting, with a focus on enhancing and leveraging existing national flood forecasting tools and capacities.</li>
+      <li>Strengthening of national disaster risk management systems and support to their alignment with the Union Civil Protection Mechanism (UCPM).</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="eh"><span class="t">PPRD East 3</span><span class="tags"><span>EWEA</span><span>TTX</span><span>FSX</span><span>IBF</span></span></div>
+    <div class="meta">DG ECHO · WP lead on Early Warning Systems · 2021–2024</div>
+    <div class="desc">Prevention, Preparedness and Response to Natural and Man-made Disasters in the Eastern Partnership countries, phase 3.</div>
+    <ul>
+      <li>Leading the Early Warning Systems (EWS) Work Package since 2024, overseeing the development and implementation of key activities.</li>
+      <li>Coordinating a team of experts for drafting “the Guidelines for the Institution of a National Wildfire EWS and establishment of EWEA Strategies”.</li>
+      <li>Collaboration with the Italian Red Cross on volunteer activation and operational readiness.</li>
+      <li>Supporting the design and execution of 10 digital and hybrid tabletop exercises (TTXs) in two cycles and 1 full-scale exercise (FSX), involving more than 20 institutions across 5 countries (hydrometeorological services, disaster management agencies, Red Cross and volunteers), to test coordination, information management and decision-making processes for disaster scenarios, including forest fires and floods, across different territorial levels.</li>
+      <li>Co-organizing on-site missions and regional workshops to provide training and conduct technical assessments.</li>
+      <li>Analyzing early warning systems and delivering tailored recommendations for Armenia, Azerbaijan, Belarus (initial phase), Georgia, Moldova and Ukraine.</li>
+      <li>Contributing to humanitarian efforts in Ukraine, Moldova, and neighboring countries by co-developing an impact-based forecasting (IBF) bulletin and associated EWEA protocols, with thresholds informed by responders’ needs.</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="eh"><span class="t">RDRM-IO</span><span class="tags"><span>EWEA</span><span>ASSESSMENT</span><span>SIMEX</span></span></div>
+    <div class="meta">EU / Indian Ocean Commission, implemented by UNDRR · 2023–2025</div>
+    <div class="desc">Assessment of Early Warning Systems in four Indian Ocean Island States.</div>
+    <ul>
+      <li>Co-design of a modular, cross-pillar EW-EAS assessment methodology, building on existing diagnostics and EW4All capacity indicators, and its application in Comoros, Madagascar, Mauritius and Seychelles (CIMA lead for Madagascar and Seychelles).</li>
+      <li>Stakeholder consultations (more than 10 rounds on EWEA chains in Madagascar and Seychelles) and testing of EWEA procedures, including chains of responsibilities, through 2 national simulation exercises involving international organizations (e.g. the Madagascar SIMEX on cyclone and floods, Antananarivo–Toamasina, September 2024, ~250 participants).</li>
+      <li>Observation of how humanitarian anticipatory action arrangements interact with national contingency plans in Madagascar during consultations and the national SIMEX.</li>
+      <li>Recommendations for strengthening institutional capacities for EWEA in National Disaster Management Agencies.</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="eh"><span class="t">IPA Floods and Fires</span><span class="tags"><span>EWEA</span><span>CPX</span><span>TOT</span></span></div>
+    <div class="meta">DG ECHO · 2021–2024</div>
+    <div class="desc">EU support to Flood Prevention and Forest Fires Risk Management in the Western Balkans and Türkiye.</div>
+    <ul>
+      <li>Support to the development of procedures and agreements to integrate flood EWs into emergency response plans through a capacity development process with a system approach.</li>
+      <li>Engagement of relevant stakeholders of the EWS (National Hydrometeorological Services, river basin agencies and civil protection authorities from national to local level).</li>
+      <li>Organization and conduction of workshops and training both at country and regional level.</li>
+      <li>Conceptualization, planning, execution and evaluation of 6 command post exercises (CPXs) involving more than 20 institutions (national and local disaster risk management agencies, hydrometeorological services and water agencies) to test current plans and procedures at all levels and promote new procedures.</li>
+      <li>Definition of general criteria for effective EWEA links for floods in the IPA Floods and Fires region.</li>
+      <li>Organization and development of a Training of Trainers programme to strengthen EWEA links.</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="eh"><span class="t">IT-Alert</span><span class="tags"><span>PUBLIC ALERT</span></span></div>
+    <div class="meta">Italian Civil Protection Department · 2021–ongoing</div>
+    <div class="desc">Experimental phase of the new Italian public alert system.</div>
+    <ul>
+      <li>Providing insights to define criteria for the new broadcast service (when, how and what).</li>
+      <li>Review of existing international public alert systems and broadcast services.</li>
+      <li>Analysis of the surveys conducted to the first activations of the IT-Alert to guide further tests.</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="eh"><span class="t">ARISTOTLE</span><span class="tags"><span>IBF</span><span>WILDFIRE</span></span></div>
+    <div class="meta">DG ECHO · 2021–ongoing</div>
+    <div class="desc">All-risk integrated system towards trans-boundary holistic early warning.</div>
+    <ul>
+      <li>Duty officer for forest fire risk, providing impact-based forecasts to support humanitarian operations in Ukraine, neighboring regions and Sudan.</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="eh"><span class="t">MISA, Marche Region, Italy</span><span class="tags"><span>PROCEDURES</span><span>TTX</span></span></div>
+    <div class="meta">Sept 2022–July 2023</div>
+    <div class="desc">Support for the revision and the update of the regional procedures for the monitoring and surveillance phase regarding flood risk management.</div>
+    <ul>
+      <li>Institution of a consultation platform for the stakeholders involved in the monitoring and surveillance phase regarding hydrological risks (regional hydrometeorological services and emergency operational center, municipalities, prefecture…).</li>
+      <li>Preparation of technical and policy documents with recommendations, including the proposal of a new procedure tested and discussed during a TTX with more than 30 actors (hydrometeorological services, national and regional civil protection agencies and several mayors).</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="eh"><span class="t">PROTERINA 4 Future</span><span class="tags"><span>DROUGHT</span><span>GOVERNANCE</span></span></div>
+    <div class="meta">Interreg Marittimo IT-FR · 2024–ongoing</div>
+    <div class="desc">Promote adaptation to climate change, disaster risk prevention and resilience, considering ecosystem approaches.</div>
+    <ul>
+      <li>Analysis of the regulatory and institutional frameworks for drought and water scarcity risk management in the cross-border cooperation area between Western Italy and Southern France.</li>
+      <li>Mapping and joint definition of the operational chains of subnational drought risk management systems.</li>
+      <li>Support for strengthening cross-border drought risk governance through the development of a Joint Action Plan defining coordinated management strategies to mitigate drought impacts, encompassing monitoring, forecasting, preparedness and prevention activities.</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="eh"><span class="t">GreenAdapt2Extremes</span><span class="tags"><span>ADAPTATION</span><span>NBS</span></span></div>
+    <div class="meta">Water4All Partnership · 2024–ongoing</div>
+    <div class="desc">Co-creation of nature-based adaptation pathways to strengthen resilience to flood and drought extremes under climate change.</div>
+    <ul>
+      <li>Co-creation of impact webs to capture the dynamics and interdependencies of current and future flood and drought impacts under climate change.</li>
+      <li>Co-development of climate adaptation pathways at river basin scale with local stakeholders, with a focus on nature-based solutions (NbS).</li>
+      <li>Evaluation of adaptation options and pathways through Multi-Criteria Analysis (MCA), considering risk reduction potential, co-benefits, social acceptability and implementation feasibility.</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="eh"><span class="t">Viet Nam</span><span class="tags"><span>GOVERNANCE</span><span>EWS</span></span></div>
+    <div class="meta">AICS · 2024–2026</div>
+    <div class="desc">Strengthening the Vietnamese regulatory framework on water resources management.</div>
+    <ul>
+      <li>Preparing a summary analysis of the Italian regulatory framework on water governance and early warning systems for flood and drought management in civil protection, to identify commonalities and differences with Viet Nam in river basin management.</li>
+      <li>Sharing good practices and recommendations for water resource management at the river basin scale.</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="eh"><span class="t">SAILOR</span><span class="tags"><span>WILDFIRE</span></span></div>
+    <div class="meta">DG ECHO · 2023–2025</div>
+    <div class="desc">Cross-border risk assessment and action plan in Georgia–Azerbaijan.</div>
+    <ul>
+      <li>Contributing to improving wildfire risk knowledge in the project area, building on the materials and analyses developed under PPRD East 3.</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="eh"><span class="t">CLIMAAX</span><span class="tags"><span>REVIEW</span></span></div>
+    <div class="meta">2024–2025</div>
+    <div class="desc">Acting as reviewer for the applications.</div>
+  </div>
+</section>
+
+</div>
+</main>
+</div>
+
+<div class="wide"><div class="tl">
+<section class="sec">
+  <h2><span class="ico fas">&#xf1da;</span>Professional experience (2007–2026)</h2>
+
+  <div class="entry">
+    <div class="eh"><span class="t">Early Warning System and Disaster Risk Management Researcher</span><span class="d">Since March 2021</span></div>
+    <div class="meta">CIMA Research Foundation, Savona, Italy · Planning and Procedure Department</div>
+    <div class="desc">Research on risk prevention and preparedness, with a primary focus on Early Warning Systems and Civil Protection planning for weather-related hazards. The work covers legal, institutional and technical assessments of EWEA systems; capacity development and the integration of early warning into emergency response plans; technical and policy recommendations and EWEA guidelines; and research on integrating climate adaptation into disaster risk management for slow- and sudden-onset hazards. The 20 simulation exercises comprise 11 tabletop exercises, 6 command post exercises, 2 SIMEX and 1 full-scale exercise; details are in the projects above.</div>
+  </div>
+
+  <div class="entry">
+    <div class="eh"><span class="t">Technical Officer</span><span class="d">2020–2021</span></div>
+    <div class="meta">Integrated Water Management Unit, Veneto Region, Venice, Italy</div>
+    <div class="desc">Italy–Croatia Interreg Project “Change We Care – Climate change on coastal and transitional changing areas: weaving a Cross-Adriatic response”.</div>
+    <ul>
+      <li>General support to work coordination of specific project tasks, including reporting, organization of meetings and communication duties, data collection and analysis.</li>
+      <li>Research activities: morphological assessment of coastal and transitional areas in the Adriatic region; evaluation of climate related risks in the Po River Delta; territorial vulnerability and morphological resilience analysis; evaluation of coastal defence effectiveness.</li>
+      <li>Analysis of climate related risk reduction policies and design of an adaptation plan on the Po River Delta for increasing resilience to climate change.</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="eh"><span class="t">Independent Researcher</span><span class="d">2018–2020</span></div>
+    <div class="meta">Berlin, Germany</div>
+    <div class="desc">Project management and students’ supervision at DICAM (Univ. of Trento, Italy) on floating debris in rivers; finalization of research papers with DICAr (Univ. of Pavia, Italy); drafting research projects for fund acquisition with TU Braunschweig, Germany.</div>
+  </div>
+
+  <div class="entry">
+    <div class="eh"><span class="t">Postdoctoral Researcher in Hydraulics</span><span class="d">2016–2018</span></div>
+    <div class="meta">CERIS – Istituto Superior Técnico, Lisbon, Portugal</div>
+    <div class="desc">European project “Steep Streams: Solid Transport Evaluation and Efficiency in Prevention: Sustainable Techniques of Rational Engineering in Advanced Methods”.</div>
+    <ul>
+      <li>Modelling hydraulic hazard related to the presence of large wood in rivers.</li>
+      <li>Analysis of structural flood mitigation measures against woody debris in steep streams.</li>
+      <li>Analysis of driftwood dynamics: test definition and elaboration of a conceptual model.</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="eh"><span class="t">Postdoctoral Researcher in Fluid Mechanics</span><span class="d">2015–2016</span></div>
+    <div class="meta">DICAM – University of Trento, Italy</div>
+    <div class="desc">Project on physical modelling of dense snow avalanches and their propagation over a loose bed.</div>
+    <ul>
+      <li>Experimental investigation on granular flows in confined channels.</li>
+      <li>Effects of the boundary conditions and modelling strategies.</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="eh"><span class="t">Geohazard Consultant</span><span class="d">Jan–Sept 2012</span></div>
+    <div class="meta">PAT Autonomous Province of Trento, Italy</div>
+    <div class="desc">PARAmount (EU project): snow-avalanche hazard and risk assessment for a mountain road; guidelines for hazard mapping along transport infrastructure.</div>
+  </div>
+
+  <div class="entry">
+    <div class="eh"><span class="t">Geotechnical Research Fellow</span><span class="d">May–Sept 2011</span></div>
+    <div class="meta">DISG – “Sapienza” University of Rome, Italy</div>
+    <div class="desc">Analysis of rockslide monitoring data (Torgiovannetto) and correlation with rainfall thresholds for landslide early warning.</div>
+  </div>
+
+  <div class="entry">
+    <div class="eh"><span class="t">Geotechnical Engineer Intern</span><span class="d">June–Sept 2007</span></div>
+    <div class="meta">Metro B1 scarl., Rome, Italy</div>
+    <div class="desc">Environmental compliance support and sustainable management of excavated soil at the Metro B1 construction site.</div>
+  </div>
+</section>
+
+<section class="sec" style="break-before:page;padding-top:3mm">
+  <h2><span class="ico fas">&#xf518;</span>Publications and presentations</h2>
+  <ul class="pubs">
+    <li><u>Meninno, S.</u>, Andreaggi, M., Fanti, S., &amp; Morando, M. (2026). Comparison of operational preparedness for drought risk in the Marittimo Interreg Cooperation Area. 14th Annual Conference of the Italian Society for Climate Sciences (SISC), Bolzano, Italy, 2–4 November 2026. Oral presentation; journal paper in preparation.</li>
+    <li><u>Meninno, S.</u>, Giambelli, M., Masi, R., Violante, F., Gioia, A., Morando, M., &amp; Ferraris, L. (2026). Guidelines for Simulation Exercises on Early Warning Systems for weather-induced risks: Exercise processes within disaster risk management in the context of international projects. CIMA Research Foundation.</li>
+    <li>Giambelli, M., <u>Meninno, S.</u>, Deda, M., Masi, R., Gioia, A., Ponte, E., Massabò, M., Vio, R., Paniccia, C., &amp; Renzulli, S. (2023). Establishing effective links between early warnings and early action: general criteria for floods. EU support to flood prevention and forest fires risk management in the Western Balkans and Turkey – IPA Floods and Fires.</li>
+    <li>Miozzo, D., <u>Meninno, S.</u>, Meschi, G., Violante, F., Masi, R., Lagasio, M., Milelli, M., Massucchielli, L., Levi, Y., Khain, P., Shtivelman, A., Stav, N., Lappi, S., &amp; Modigliani, U. (2023). Supporting the humanitarian effort in Ukraine. ECMWF Newsletter, 175, 11–13. <a href="https://www.ecmwf.int/en/newsletter/175/news/supporting-humanitarian-effort-ukraine">ecmwf.int/en/newsletter/175</a></li>
+    <li><u>Meninno, S.</u> (coord.) et al. Guidelines for the Institution of a National Wildfire EWS and establishment of EWEA Strategies. PPRD East 3 programme (DG ECHO).</li>
+    <li>Persi, E., <u>Meninno, S.</u>, Petaccia, G., Sibilla, S., &amp; Armanini, A. (2022). Modelling large wood transport in semi-congested regime with multiple entry points. Water, 14(3), 421. <a href="https://doi.org/10.3390/w14030421">doi.org/10.3390/w14030421</a></li>
+    <li>Sibilla, S., <u>Meninno, S.</u>, &amp; Canelas, R. B. (2020). Recent developments in the analysis of large wood dynamics in fluvial systems. Environmental Fluid Mechanics, 20, 479–484. <a href="https://doi.org/10.1007/s10652-020-09741-x">doi.org/10.1007/s10652-020-09741-x</a></li>
+    <li><u>Meninno, S.</u>, Canelas, R. B., &amp; Cardoso, A. H. (2019). Coupling check dams with large wood retention structures in clean water. Environmental Fluid Mechanics. <a href="https://doi.org/10.1007/s10652-019-09711-y">doi.org/10.1007/s10652-019-09711-y</a></li>
+    <li><u>Meninno, S.</u>, Persi, E., Petaccia, G., Sibilla, S., &amp; Armanini, A. (2019). An experimental and theoretical analysis of floating wood diffusion coefficients. Environmental Fluid Mechanics. <a href="https://doi.org/10.1007/s10652-019-09693-x">doi.org/10.1007/s10652-019-09693-x</a></li>
+    <li><u>Meninno, S.</u>, Armanini, A., &amp; Larcher, M. (2018). Gravity-driven, dry granular flows over a loose bed in stationary and homogeneous conditions. Physical Review Fluids, 3, 024301. <a href="https://doi.org/10.1103/PhysRevFluids.3.024301">doi.org/10.1103/PhysRevFluids.3.024301</a></li>
+    <li><u>Meninno, S.</u> (2015). Mechanics of dry granular flows driven by gravity [PhD dissertation]. University of Trento.</li>
+    <li>PARAmount project (2012). Management and Implementation Handbook: report on the communication and implementation of risk management tools, methods and procedures in the PARAmount testbeds.</li>
+  </ul>
+  <p class="gdpr">I hereby authorize the processing of my personal data in accordance with Regulation (EU) 2016/679 (GDPR).</p>
+</section>
+
+</div></div>
+</body>
+</html>
